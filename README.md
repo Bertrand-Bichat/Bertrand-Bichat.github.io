@@ -5,30 +5,7 @@
 * Github : https://github.com/Bertrand-Bichat
 * Medium : https://medium.com/@bertrand.bichat
 * Malt (plateforme freelance) : https://www.malt.fr/profile/bertrandbichat
-
-# Mes projets
-
-* Qonto Community (forum pour experts financiers et comptables) : https://community.qonto.com
-* LETO (conformité RGPD pour les PME) : https://www.leto.legal/
-* Le p'tit observatoire (Ruby on Rails) : https://www.leptitobservatoire.fr/
-* Mootiv (Ruby on Rails) : https://mootiv.fr/
-* Toucan Solutions (Ruby on Rails) : https://www.toucansolutions.ca/
-* JANA concierge (Ruby on Rails) : https://www.jana-concierge.com/
-* App de démonstration pour tester l'update live du DOM d'une page entière via ActionCable et Stimulus : https://github.com/Bertrand-Bichat/actioncable-demo
-* Koach & Co (Ruby on Rails) : https://github.com/claire-gtr/kotch
-* Zenith Patrimoine (Ruby on Rails) : https://github.com/Bertrand-Bichat/Zenith_patrimoine
-* Sunryse (Ruby on Rails) : https://github.com/Bertrand-Bichat/Sunryse
-* Templates Ruby on Rails personnalisés pour `rails new` : https://github.com/Bertrand-Bichat/rails-templates/
-* Divers templates de fichiers (navbar, footer, fichiers YAML pour traduction en français) : https://github.com/Bertrand-Bichat/awesome-navbars/
-* App de test pour PWA (Ruby on Rails - Progressive Web Application) : https://progressive-web-app-test.fly.dev/
-
-https://github.com/Bertrand-Bichat/pwa-test
-
-* HOLIVIA (Ruby on Rails) : https://app.holivia.fr/
-* Mon portfolio (page Github) : https://bertrand-bichat.github.io/
-* LUDIN (Ruby on Rails) : https://ludin-copy.herokuapp.com/
-* Ludorent (Ruby on Rails) : https://ludorent.fly.dev/
-* Editeur de Markdown (React.js) : https://markdown-app-bertrand.fly.dev/
+* Mon portfolio : https://bertrand-bichat.github.io/
 
 # Mes articles internet
 
